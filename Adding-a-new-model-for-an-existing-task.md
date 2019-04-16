@@ -1,8 +1,8 @@
 - Write Stan file
-- Write json file
+- Write JSON file
 - R-related:
     - R code for your new model
     - Documentation
     - Add to `plotting.R`
-    - Run roxygen2 to generate .Rd file
+    - Run roxygen to generate Rd file
 - Auto-generate python file
