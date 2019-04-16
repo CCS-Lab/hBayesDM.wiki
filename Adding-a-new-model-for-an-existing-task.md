@@ -1,8 +1,11 @@
+# Outline
+
 - Write Stan file
 - Write JSON file
 - R-related:
-    - R code for your new model
-    - Documentation
-    - Add to `plotting.R`
+    - Write R code for your new model
+    - Write documentation
+    - Add function to `plotting.R`
     - Run roxygen to generate Rd file
-- Auto-generate python file
+- Python-related:
+    - Auto-generate python file
