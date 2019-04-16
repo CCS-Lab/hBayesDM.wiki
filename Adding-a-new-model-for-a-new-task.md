@@ -1,0 +1,11 @@
+- Write Stan file
+- Write JSON file
+- Provide example data
+- R-related:
+    - R code for your new model
+    - Documentation
+    - Add to `plotting.R`
+    - Run roxygen to generate Rd file
+- Python-related:
+    - Write `preprocess_func` for the new task
+    - Auto-generate python file
