@@ -45,7 +45,7 @@ In this section, you will create/update the necessary files for the R package `h
 
 ## Run `roxygen2::roxygenize()`
 
-`roxygen2` helps developers with the petty details of maintaining an R package.  
+`roxygen2` helps developers with the petty details of managing an R package.  
 Once you've completed all the steps up to now, run `roxygenize()` by one the following methods:
 
 <details><summary>Using RStudio</summary>
