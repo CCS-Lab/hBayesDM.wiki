@@ -21,7 +21,7 @@ In this section, you will write and commit the common-files regarding your new m
 
 **You only have to do this once per every *new task*, whereas JSON and Stan files need to be written for each *new model*.**
 
-Start off by isolating the data columns you need for the modeling. Remove all the other columns in the example file, and change the names of the columns you will use to something short and representative.
+Start off by isolating the data columns you need for the modeling. Remove all the other columns in the example file, and change the names of the columns you will use to something representative but short.
 
 Of course, because this is a hierarchical Bayesian modeling package that fits model-parameters of multiple subjects, you will always need a reserved column to specify the subject's ID for each row(trial) of data. Make sure to name this data column `subjID`. (This is the convention we use in hBayesDM.)
 
