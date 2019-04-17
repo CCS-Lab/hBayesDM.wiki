@@ -1,9 +1,9 @@
 # 0. Outline
 
 1. Common-files ─ `hBayesDM-models`:
-    - Write Stan file
-    - Write JSON file
     - Provide example data for the new task
+    - Write JSON file
+    - Write Stan file
 2. R-related ─ `hBayesDM`:
     - Write R code for your new model
     - Write documentation
@@ -15,13 +15,33 @@
 
 # 1. Common-files ─ `hBayesDM-models`
 
+In this section, you will write and commit the common-files regarding your new model into `hBayesDM-models`.
+
 ## Provide example data for the new task
 
-You only have to do this once per every new *task*, whereas Stan and JSON files need to be written for each new *model*.
+You only have to do this once per every new *task*, whereas JSON and Stan files need to be written for each new *model*.
+
+## Write JSON file
+
+## Write Stan file
+
+Stan code is the workhorse of the sampling and model-fitting in hBayesDM.
+
+For documentation and reference manuals to Stan, the probabilistic programming language, see:  
+https://mc-stan.org/users/documentation/
+
+Your (newly written) Stan file should be committed to the directory: `hBayesDM-models/stan_files/`.
+```
+cd hBayesDM-models
+cd stan_files
+
+git add <your-model-name>.stan
+git commit -m "Your commit message here"
+```
 
 # 2. R-related ─ `hBayesDM`
 
-In this section, you will create/update the necessary files for the R package - `hBayesDM`.
+In this section, you will create/update the necessary files for the R package `hBayesDM`.
 
 ## Run `roxygen2::roxygenize()`
 
