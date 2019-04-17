@@ -25,11 +25,11 @@ Start off by isolating the data columns you need for the modeling. Remove all th
 
 Of course, because this is a hierarchical Bayesian modeling package that fits model-parameters of multiple subjects, you will always need a reserved column to specify the subject's ID for each row of data. **Make sure to name this data column `subjID`.** (This is the convention we use in hBayesDM.)
 
-Currently, hBayesDM requires that the example file (and all future user data files) follow a ***tab-separated*** format.
+Currently, hBayesDM requires that the example file (and user data) follow a ***tab-separated*** format.
 
-Refer to the other example data files in directory `hBayesDM-models/extdata/` for help.
+Refer to the other example files in directory `hBayesDM-models/extdata/` for help.
 
-The name of the example file for your new model should follow the following format:
+The name of the example data file for your new model should follow the following format:
 ```
 <task-name>_exampleData.txt
 ```
