@@ -33,7 +33,7 @@ The name of the example data file for your new model should follow the following
 ```
 <task-name>_exampleData.txt
 ```
-before it also gets committed to the same directory:
+before it also gets committed to the (same) directory: `hBayesDM-models/extdata/`
 ```
 cd hBayesDM-models
 cd extdata
@@ -49,6 +49,12 @@ git commit -m "Commit example file for gng task"
 ```
 
 ## Write JSON file
+
+> JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. https://www.json.org/
+
+The JSON file for your model is where you will specify the meaningful names (and some meaningful values) you intend to use in the code to come. What is the name of the task, name of the model; what are the names of the parameters of your model, what are their ranges? These identifiers (variable names) need to be used consistently throughout the Stan/R/python codes, for the code to both function *and* be readable. Think of the JSON file as a quick summary or specification describing your model code.
+
+In fact, we're in the process of writing scripts that automatically generate R/python codes (you previously would have had to write yourself) directly from the json file you specified. This "auto-code-writer" has already been implemented for the python version of hBayesDM, and is under development for R.
 
 ## Write Stan file
 
