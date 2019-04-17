@@ -52,9 +52,9 @@ git commit -m "Commit example file for gng task"
 
 > JSON (JavaScript Object Notation) is a lightweight data-interchange format. It is easy for humans to read and write. It is easy for machines to parse and generate. https://www.json.org/
 
-The JSON file for your model is where you will specify the meaningful names (and some meaningful values) you intend to use in the code to come. What is the name of the task, name of the model; what are the names of the parameters of your model, what are their ranges? These identifiers (variable names) need to be used consistently throughout the Stan/R/python codes, for the code to both function *and* be readable. Think of the JSON file as a quick summary or specification describing your model code.
+The JSON file for your model is where you will specify the meaningful names (and some meaningful values) you intend to use throughout the code. What is the name of the task, name of the model; what are the names of the parameters of your model, what are their ranges? These identifiers (variable names) need to be used consistently throughout the Stan/R/python codes, both for the code to function correctly *and* be readable. Think of the JSON file as a quick summary or specification for your model.
 
-In fact, we're in the process of writing scripts that automatically generate R/python codes (you previously would have had to write yourself) directly from the json file you specified. This "auto-code-writer" has already been implemented for the python version of hBayesDM, and is under development for R.
+In fact, we're in the process of writing scripts that automatically generate R/python codes (that you previously would have had to write yourself) directly from the specified json file. This "automated code-writer" has already been implemented for the python version of hBayesDM, and is under development for R.
 
 ## Write Stan file
 
@@ -75,6 +75,12 @@ git commit -m "Your commit message here"
 # 2. R-related ─ `hBayesDM`
 
 In this section, you will create/update the necessary files for the R package `hBayesDM`.
+
+## Write R code for your new model
+
+## Write documentation
+
+## Add function to `plotting.R`
 
 ## Run `roxygen2::roxygenize()`
 
