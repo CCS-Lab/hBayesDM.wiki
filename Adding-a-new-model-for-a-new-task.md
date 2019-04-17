@@ -30,7 +30,7 @@ Stan code is the workhorse of the sampling and model-fitting in hBayesDM.
 For documentation and reference manuals to Stan, the probabilistic programming language, see:  
 https://mc-stan.org/users/documentation/
 
-Your (newly written) Stan file should be committed to the directory: `hBayesDM-models/stan_files/`.
+Your (newly written) Stan file should be committed to the directory: `hBayesDM-models/stan_files/`
 ```
 cd hBayesDM-models
 cd stan_files
