@@ -21,6 +21,32 @@ In this section, you will write and commit the common-files regarding your new m
 
 You only have to do this once per every new *task*, whereas JSON and Stan files need to be written for each new *model*.
 
+Start off by isolating the data columns you need for the modeling. Remove all the other columns in the example file, and change the names of the columns you will use to something short and representative.
+
+Of course, because this is a hierarchical Bayesian modeling package that fits model-parameters of multiple subjects, you will always need a reserved column to specify the subject's ID for each row(trial) of data. Make sure to name this data column `subjID`. (This is the convention we use in hBayesDM.)
+
+Currently, hBayesDM requires that the example file (and user data files) follow a ***tab-separated*** format.
+
+Refer to the other example data files in directory `hBayesDM-models/extdata/` for help.  
+The name of the example file for your new model should follow the following format:
+```
+<task-name>_exampleData.txt
+```
+before it also gets committed to the same directory:
+```
+cd hBayesDM-models
+cd extdata
+
+git add <task-name>_exampleData.txt
+git commit -m "Your commit message here"
+```
+
+Ex)
+```sh
+git add gng_exampleData.txt
+git commit -m "Commit example data file for gng task"
+```
+
 ## Write JSON file
 
 ## Write Stan file
