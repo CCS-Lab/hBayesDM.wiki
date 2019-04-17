@@ -19,7 +19,7 @@ In this section, you will write and commit the common-files regarding your new m
 
 ## Provide example data for the new task
 
-You only have to do this once per every new *task*, whereas JSON and Stan files need to be written for each new *model*.
+**You only have to do this once per every new *task*, whereas JSON and Stan files need to be written for each new *model*.**
 
 Start off by isolating the data columns you need for the modeling. Remove all the other columns in the example file, and change the names of the columns you will use to something short and representative.
 
