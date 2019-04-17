@@ -1,25 +1,25 @@
 # 0. Outline
 
-1. Common-files (`hBayesDM-models`):
+1. Common-files ─ `hBayesDM-models`:
     - Write Stan file
     - Write JSON file
     - Provide example data for the new task
-2. R-related (`hBayesDM`):
+2. R-related ─ `hBayesDM`:
     - Write R code for your new model
     - Write documentation
     - Add function to `plotting.R`
-    - Run `roxygen2::roxygenize()`
-3. Python-related (`hBayesDM-py`):
+    - Run `roxygenize()`
+3. Python-related ─ `hBayesDM-py`:
     - Write `preprocess_func` for the new task
     - Auto-generate python file
 
-# 1. Common-files (`hBayesDM-models`)
+# 1. Common-files ─ `hBayesDM-models`
 
 ## Provide example data for the new task
 
 You only have to do this once per every new *task*, whereas Stan and JSON files need to be written for each new *model*.
 
-# 2. R-related (`hBayesDM`)
+# 2. R-related ─ `hBayesDM`
 
 In this section, you will create/update the necessary files for the R package - `hBayesDM`.
 
