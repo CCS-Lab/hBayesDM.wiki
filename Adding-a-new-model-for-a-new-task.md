@@ -15,7 +15,7 @@
 
 # 1. Common-files ─ `hBayesDM-models`
 
-In this section, you will write and commit the common-files regarding your new model into `hBayesDM-models`.
+In this section, you will write and commit the common-files regarding your new model, into `hBayesDM-models`.
 
 ## Provide example data for the new task
 
