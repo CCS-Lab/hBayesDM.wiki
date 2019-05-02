@@ -87,7 +87,7 @@ In this section, you will create/update the necessary files for the R package `h
 `roxygen2` helps developers with the petty details of managing an R package.  
 Once you've completed all the steps up to now, run `roxygenize()` by one the following methods:
 
-<details><summary>Using RStudio</summary>
+<details><summary>Using RStudio <i>(recommended)</i></summary>
 <p>
 
 *Open the hBayesDM project via the `hBayesDM.Rproj` file in the repo directory.*
@@ -119,6 +119,16 @@ R -e 'roxygen2::roxygenize()'
 # opens & executes on one go
 ```
 </p></details>
+
+If `roxygen2::roxygenize()` gives an error like the following:
+```
+Error in getDLLRegisteredRoutines.DLLInfo(dll, addNames = FALSE) : 
+  must specify DLL via a “DLLInfo” object. See getLoadedDLLs()
+```
+Run this command first, then try again:
+```
+pkgbuild::compile_dll()
+```
 
 #### After running `roxygenize()` make sure that:
 - `roxygenize()` has not returned any errors.
