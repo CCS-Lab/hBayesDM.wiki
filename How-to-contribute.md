@@ -80,7 +80,7 @@ git checkout -b feature/add-new-gng-model develop
 
 ### 3. Implement and add new model
 
-See the corresponding Wiki for either *adding a new model to an existing task* or *adding a new model and task altogether*.
+See [this wiki page](https://github.com/CCS-Lab/hBayesDM/wiki/How-to-add-new-model) for details.
 
 ### 4. Make a pull request
 
