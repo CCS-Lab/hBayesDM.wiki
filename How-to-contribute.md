@@ -9,9 +9,6 @@ To contribute hBayesDM, you should prepare several prerequisites as below:
 - (recommended) Text code editors (e.g., VS code, Atom, Sublime text)
 
 It is recommended to install hBayesDM first to get ready with its dependencies.
-You can find how to install hBayesDM on [this page][wiki-installation].
-
-[wiki-installation]: https://github.com/CCS-Lab/hBayesDM/wiki/Installation
 
 ## Overall Workflow
 
