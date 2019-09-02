@@ -16,10 +16,6 @@
 7. **Install R and Python packages**  
    `hBayesDM/R/` (for R)  
    `hBayesDM/Python` (for Python)
-8. **Run tests for your model**  
-   `hBayesDM/R/tests/` (for R)  
-   `hBayesDM/Python/tests/` (for Python)
-
 
 ## Step 1) Write a YAML file for model information
 
