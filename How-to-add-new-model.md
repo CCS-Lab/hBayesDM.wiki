@@ -1,3 +1,5 @@
+Before you start, you'd be better to check out [How to contribute](https://github.com/CCS-Lab/hBayesDM/wiki/How-to-contribute) page to set up your environment.
+
 ## Outline
 
 1. **Write a YAML file for model information**  
