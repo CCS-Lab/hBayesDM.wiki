@@ -159,7 +159,7 @@ cd $HBAYESDM_GIT_DIRECTORY/commons
 ```
 where `$HBAYESDM_GIT_DIRECTORY` is where you cloned the hBayesDM repository.
 
-Note that it requires Python 3.5 or higher version with [PyYAML][pyyaml] installed.
+Note that it requires Python 3.6 or higher version with [PyYAML][pyyaml] installed.
 
 [pyyaml]: https://pyyaml.org/
 
