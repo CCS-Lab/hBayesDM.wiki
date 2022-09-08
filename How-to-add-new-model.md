@@ -173,7 +173,7 @@ Once you've completed all the steps up to now, run `roxygenize()` by one the fol
 Open the hBayesDM project via the `hBayesDM.Rproj` file in the repo directory.
 
 ```r
-> roxygen2::roxygenize()
+roxygen2::roxygenize()
 ```
 </p></details>
 
